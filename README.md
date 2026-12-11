@@ -26,4 +26,4 @@ I used Generative AI tools, including ChatGPT and Google Gemini, as learning ass
 
 ## Link to the Project Notebooks<br>
 
-https://colab.research.google.com/drive/103-ZrrmTGw3DV8GXzVnu19BZOGcc7Moc?usp=sharing
+[https://colab.research.google.com/drive/103-ZrrmTGw3DV8GXzVnu19BZOGcc7Moc?usp=sharing](https://drive.google.com/drive/folders/1vgECJQGVgVWBH2S_ktLTVKVzLiZYRPX1?usp=sharing)
